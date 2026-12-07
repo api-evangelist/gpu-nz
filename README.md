@@ -74,7 +74,7 @@ Everything profiled for gpu.nz is published on APIs.io rather than in this repos
 
 ### APIs (7)
 
-- [gpu.nz API](https://apis.io/apis/gpu-nz/gpu-nz-api/) — Rent GPU servers via REST API, supports ruble and dollar billing, includes endpoints for catalog, instances, keys, and account management.
+- [gpu.nz MCP Server](https://apis.io/apis/gpu-nz/gpu-nz-mcp/) — Remote Streamable HTTP MCP server for AI agents to browse GPU models and offers, estimate VRAM, and rent, start, stop and destroy GPU servers on gpu.nz;…
 - [gpu.nz Account API](https://apis.io/apis/gpu-nz/gpu-nz-account-api/) — Profile, balance and transactions
 - [gpu.nz Auth API](https://apis.io/apis/gpu-nz/gpu-nz-auth-api/) — Device flow for gpunz login
 - [gpu.nz Catalog API](https://apis.io/apis/gpu-nz/gpu-nz-catalog-api/) — GPUs, offers and templates
@@ -97,6 +97,17 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [gpu.nz Agentic Access](https://apis.io/agentic-access/gpu-nz/gpu-nz-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApiKeyCreated](https://apis.io/schemas/gpu-nz/gpu-nz-api-key-created/)
+- [Instance](https://apis.io/schemas/gpu-nz/gpu-nz-instance/)
+- [InstanceCreate](https://apis.io/schemas/gpu-nz/gpu-nz-instance-create/)
+- [Offer](https://apis.io/schemas/gpu-nz/gpu-nz-offer/)
+- [Template](https://apis.io/schemas/gpu-nz/gpu-nz-template/)
+- [TemplateCreate](https://apis.io/schemas/gpu-nz/gpu-nz-template-create/)
 
 #### JSON-LD (1)
 
@@ -122,6 +133,12 @@ Authentication, trust centre, and vulnerability disclosure.
 Published plans, tiers and prices.
 
 - [gpu.nz Plans Pricing](https://apis.io/plans/gpu-nz/gpu-nz-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [gpu.nz Rate Limits](https://apis.io/rate-limits/gpu-nz/gpu-nz-rate-limits/)
 
 ## Where to find this API
 
